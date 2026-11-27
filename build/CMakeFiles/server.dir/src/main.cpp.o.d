@@ -69,12 +69,12 @@ CMakeFiles/server.dir/src/main.cpp.o: \
  /usr/include/asm-generic/ioctl.h /usr/include/linux/sockios.h \
  /usr/include/x86_64-linux-gnu/bits/ioctl-types.h \
  /usr/include/x86_64-linux-gnu/sys/ttydefaults.h \
- /usr/include/x86_64-linux-gnu/bits/epoll.h /usr/include/c++/15/mutex \
- /usr/include/c++/15/bits/requires_hosted.h \
+ /usr/include/x86_64-linux-gnu/bits/epoll.h /usr/include/c++/15/cstdint \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h \
- /usr/include/c++/15/pstl/pstl_config.h /usr/include/c++/15/tuple \
+ /usr/include/c++/15/pstl/pstl_config.h /usr/include/c++/15/mutex \
+ /usr/include/c++/15/bits/requires_hosted.h /usr/include/c++/15/tuple \
  /usr/include/c++/15/bits/stl_pair.h /usr/include/c++/15/type_traits \
  /usr/include/c++/15/bits/version.h /usr/include/c++/15/bits/move.h \
  /usr/include/c++/15/bits/utility.h \
@@ -85,8 +85,7 @@ CMakeFiles/server.dir/src/main.cpp.o: \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
  /usr/include/x86_64-linux-gnu/bits/types/error_t.h \
  /usr/include/c++/15/bits/chrono.h /usr/include/c++/15/ratio \
- /usr/include/c++/15/cstdint /usr/include/c++/15/limits \
- /usr/include/c++/15/ctime /usr/include/time.h \
+ /usr/include/c++/15/limits /usr/include/c++/15/ctime /usr/include/time.h \
  /usr/include/x86_64-linux-gnu/bits/time.h \
  /usr/include/x86_64-linux-gnu/bits/timex.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_tm.h \
@@ -240,4 +239,6 @@ CMakeFiles/server.dir/src/main.cpp.o: \
  /usr/include/c++/15/bits/deque.tcc /usr/include/c++/15/bits/stl_heap.h \
  /usr/include/c++/15/bits/stl_queue.h /usr/include/c++/15/thread \
  /usr/include/c++/15/bits/std_thread.h \
- /usr/include/c++/15/bits/this_thread_sleep.h
+ /usr/include/c++/15/bits/this_thread_sleep.h \
+ /home/ubuntu/Clion/www/webserver/src/timer/timer.h \
+ /usr/include/c++/15/chrono
