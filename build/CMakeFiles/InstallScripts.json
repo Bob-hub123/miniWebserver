@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ubuntu/Clion/www/webserver/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

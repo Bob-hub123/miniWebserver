@@ -1,0 +1,3 @@
+/home/ubuntu/Clion/www/webserver/build/CMakeFiles/server.dir
+/home/ubuntu/Clion/www/webserver/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/Clion/www/webserver/build/CMakeFiles/rebuild_cache.dir
